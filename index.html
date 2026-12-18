@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>코어브릿지 COREBRIDGE — 무료 도구 20종 · Pro·대행</title>
+<meta name="description" content="배달·카페·숙박·미용·스마트스토어 사장님의 정산·급여·고객관리 도구 20종. 가입·설치 없이 브라우저에서 바로. 무료로 먼저 써보고, 필요할 때만 Pro·대행.">
+<meta name="theme-color" content="#0b1220">
+<link rel="canonical" href="https://ktown999.github.io/corebridge/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="코어브릿지 COREBRIDGE">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="코어브릿지 COREBRIDGE — 무료 도구 20종 · Pro·대행">
+<meta property="og:description" content="배달·카페·숙박·미용·스마트스토어 사장님의 정산·급여·고객관리 도구 20종. 가입·설치 없이 브라우저에서 바로.">
+<meta property="og:url" content="https://ktown999.github.io/corebridge/">
+<meta property="og:image" content="https://ktown999.github.io/corebridge/corebridge_card.png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="510">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="코어브릿지 COREBRIDGE — 무료 도구 20종 · Pro·대행">
+<meta name="twitter:description" content="무료로 먼저 써보세요. 필요할 때만 유료로.">
+<meta name="twitter:image" content="https://ktown999.github.io/corebridge/corebridge_card.png">
+<link rel="icon" href="corebridge_logo.png" type="image/png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "코어브릿지 COREBRIDGE",
+  "url": "https://ktown999.github.io/corebridge/",
+  "email": "bridgeco31@gmail.com",
+  "description": "배달·카페·숙박·미용·스마트스토어 사장님을 위한 무료 웹 도구 20종과 Pro·대행 안내."
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0b1220; --ink2:#1d2b45; --body:#33415c; --muted:#5b6b86; --faint:#93a1b7;
+  --line:#e4e9f2; --line2:#eef2f8; --bg:#f5f7fb; --card:#fff;
+  --brand:#3b5bfd; --brand2:#7c5cff; --brand-ink:#2a43c9;
+  --ok:#0d9f70; --ok-bg:#e8f8f1; --warn:#8a5a00; --warn-bg:#fff4cc;
+  --yellow:#ffe14d; --red:#e23d32;
+  --radius:20px; --radius-s:12px;
+  --shadow:0 1px 2px rgba(16,24,40,.05),0 18px 40px -24px rgba(16,24,40,.35);
+  --shadow-s:0 1px 2px rgba(16,24,40,.06),0 8px 20px -14px rgba(16,24,40,.35);
+  --sans:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR","Segoe UI",Roboto,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--body);font-size:16px;line-height:1.62;-webkit-font-smoothing:antialiased;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.22;letter-spacing:-.025em}
+p{margin:0}
+a{color:var(--brand-ink);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #b9c6ff;outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+[id]{scroll-margin-top:76px}
+
+/* top */
+.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:900;color:var(--ink);letter-spacing:-.03em;font-size:17px}
+.brand:hover{text-decoration:none}
+.brand .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--brand2));display:grid;place-items:center;color:#fff;font-size:14px;font-weight:900}
+.brand small{display:block;font-weight:700;font-size:10px;color:var(--muted);letter-spacing:.14em;margin-top:-2px}
+.top nav{margin-left:auto;display:flex;gap:16px}
+.top nav a{color:var(--ink2);font-weight:700;font-size:14px}
+.top nav a:hover{color:var(--brand-ink);text-decoration:none}
+@media(max-width:640px){.top nav a:nth-child(3){display:none}}
+
+/* hero */
+.hero{padding:44px 0 30px;background:linear-gradient(180deg,#fff 0%,#f5f7fb 100%)}
+.eyebrow{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.02em;color:#1b2b55;background:var(--yellow);border-radius:999px;padding:6px 12px;margin-bottom:16px}
+.hero h1{font-size:clamp(32px,6.4vw,56px);font-weight:900;letter-spacing:-.04em}
+.hero h1 span{color:var(--brand-ink)}
+.hero .sub{margin-top:16px;font-size:clamp(16px,2.4vw,19px);color:var(--ink2);font-weight:600;max-width:760px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:800;font-size:16px;border-radius:12px;padding:14px 20px;border:1px solid transparent;cursor:pointer;text-decoration:none}
+.btn:hover{text-decoration:none}
+.btn.primary{background:var(--ink);color:#fff;box-shadow:var(--shadow-s)}
+.btn.primary:hover{background:#16233a}
+.btn.ghost{background:#fff;color:var(--ink);border-color:#cfd8e6}
+.btn.ghost:hover{background:#f0f4ff;border-color:#aebcf5}
+.btn.small{padding:10px 14px;font-size:14px;border-radius:10px}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:22px 0 0}
+.badges li{font-size:13px;font-weight:700;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.badges li::before{content:"✓ ";color:var(--ok)}
+
+/* sections */
+.section{padding:38px 0}
+.sec-head{margin-bottom:18px}
+.kicker{font-weight:900;font-size:12.5px;letter-spacing:.12em;color:var(--brand-ink);margin-bottom:6px}
+.sec-head h2{font-size:clamp(24px,4.4vw,36px);font-weight:900}
+.sec-head .note{margin-top:8px;color:var(--muted);font-size:14.5px;font-weight:600}
+.sec-head .lead{margin-top:10px;color:var(--ink2);font-size:16px;max-width:760px}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.cards{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-s);display:flex;flex-direction:column}
+.tag{display:inline-block;font-size:12px;font-weight:800;color:var(--brand-ink);background:#eef2ff;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+.card h3{font-size:22px;font-weight:900}
+.card .hook{margin-top:8px;font-size:17.5px;font-weight:800;color:var(--ink);line-height:1.4}
+.card .desc{margin-top:6px;font-size:14.5px;color:var(--body)}
+.plans{margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
+.plans div{display:flex;gap:8px;font-size:14px;line-height:1.45}
+.plans dt{flex:0 0 auto;font-weight:800;border-radius:6px;padding:1px 7px;height:fit-content}
+.plans .free dt{background:var(--ok-bg);color:var(--ok)}
+.plans .paid dt{background:var(--warn-bg);color:var(--warn)}
+.plans dd{margin:0;color:var(--ink2);font-weight:600}
+.card .btns{margin-top:auto;padding-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.card .foot-note{margin-top:10px;font-size:12.5px;color:var(--muted);line-height:1.5}
+
+/* baedal feature */
+.feature{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);display:grid;grid-template-columns:1.35fr .65fr;gap:18px}
+@media(max-width:840px){.feature{grid-template-columns:1fr}}
+.feature h3{font-size:26px;font-weight:900}
+.feature .hook{margin-top:6px;font-size:21px;font-weight:900;color:var(--ink);letter-spacing:-.02em}
+.feature .hook b{background:linear-gradient(transparent 58%,var(--yellow) 58%)}
+.feature .desc{margin-top:8px;font-size:15.5px}
+.feature .price-box{background:#f7f9ff;border:1px solid #dfe6ff;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.price-box .line{font-size:14.5px;font-weight:700;color:var(--ink2)}
+.price-box .line .free{color:var(--ok)}
+.price-box .btns{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.price-box .small-note{font-size:12.5px;color:var(--muted);line-height:1.5}
+
+/* shortform */
+.sf{background:#0b1220;color:#e9eefb;border-radius:var(--radius);padding:28px 22px;box-shadow:var(--shadow)}
+.sf .kicker{color:#ffd84d}
+.sf h2{color:#fff;font-size:clamp(24px,4.4vw,36px);font-weight:900}
+.sf .sub{margin-top:10px;color:#c7d2e8;font-size:16px;font-weight:600}
+.sf-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+@media(max-width:760px){.sf-grid{grid-template-columns:1fr}}
+.sf-plan{background:#141e33;border:1px solid #2a3a5c;border-radius:16px;padding:18px;display:flex;flex-direction:column}
+.sf-plan.hot{border-color:#ffd84d}
+.sf-plan .name{font-size:14px;font-weight:800;color:#ffd84d;letter-spacing:.04em}
+.sf-plan .price{margin-top:4px;font-size:30px;font-weight:900;color:#fff;letter-spacing:-.02em}
+.sf-plan .price small{font-size:14px;font-weight:700;color:#c7d2e8}
+.sf-plan ul{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.sf-plan li{font-size:14.5px;color:#e6ecf8;font-weight:600}
+.sf-plan li::before{content:"· ";color:#ffd84d;font-weight:900}
+.sf-note{margin-top:14px;color:#a9b8d3;font-size:13px}
+.sf .btn.primary{background:#ffd84d;color:#0b1220}
+.sf .btn.primary:hover{background:#ffe777}
+.sf .btn.ghost{background:#141e33;color:#fff;border-color:#2a3a5c}
+.sf-cta{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sf-cta .sub2{font-size:14px;color:#c7d2e8;font-weight:700}
+
+/* directory */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.chips button{font-family:inherit;font-size:13.5px;font-weight:800;border:1px solid #cfd8e6;background:#fff;color:var(--ink2);border-radius:999px;padding:7px 13px;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dir{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media(max-width:900px){.dir{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.dir{grid-template-columns:1fr}}
+.tool{background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px;display:flex;flex-direction:column;gap:4px;box-shadow:var(--shadow-s)}
+.tool[hidden]{display:none}
+.tool .cat{font-size:11.5px;font-weight:800;color:var(--brand-ink);letter-spacing:.01em}
+.tool .cat i{font-style:normal;color:var(--muted);font-weight:700}
+.tool h3{font-size:17px;font-weight:900}
+.tool .lang{display:inline-block;margin-left:6px;font-size:10.5px;font-weight:800;color:#5b6b86;background:#eef2f8;border-radius:5px;padding:1px 5px;vertical-align:middle}
+.tool p{font-size:13.5px;color:var(--body);line-height:1.5}
+.tool a.go{margin-top:8px;font-weight:800;font-size:13.5px;color:var(--brand-ink)}
+
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-top:8px}
+.faq details summary{cursor:pointer;font-weight:800;color:var(--ink);font-size:15.5px}
+.faq details p{margin-top:8px;font-size:14.5px;color:var(--body)}
+
+/* footer */
+footer{margin-top:30px;background:#fff;border-top:1px solid var(--line);padding:26px 0 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;font-size:13.5px;color:var(--muted)}
+footer b{color:var(--ink)}
+footer a{font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">C</span><span>코어브릿지<small>COREBRIDGE</small></span></a>
+    <nav aria-label="바로가기">
+      <a href="#paid">Pro·대행</a>
+      <a href="#shortform">숏폼 대행</a>
+      <a href="#tools">무료 도구</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">코어브릿지 COREBRIDGE · 무료 도구 20종</span>
+      <h1>무료로 먼저 써보세요.<br><span>필요할 때만 유료로.</span></h1>
+      <p class="sub">배달·카페·숙박·미용·스마트스토어 사장님의 정산·급여·고객관리 도구 20종. 가입·설치 없이 브라우저에서 바로.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#tools">무료 도구 보기</a>
+        <a class="btn ghost" href="#paid">Pro·대행 가격</a>
+      </div>
+      <ul class="badges">
+        <li>가입 없음</li>
+        <li>파일이 서버로 전송되지 않음</li>
+        <li>무료 범위는 계속 무료</li>
+        <li>한국어·원화(₩) 기준</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="paid">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">PRO · 대행</p>
+        <h2>무료는 그대로. 손이 더 필요할 때만.</h2>
+        <p class="note">Pro·대행은 지금 이메일 신청으로 받습니다. (결제 링크는 준비 중)</p>
+      </div>
+      <div class="cards">
+
+        <article class="card">
+          <span class="tag">스마트스토어·셀러</span>
+          <h3>셀브릿지</h3>
+          <p class="hook">공급가 21,900원짜리를 19,900원에 올리기 전에</p>
+          <p class="desc">공급사 단가표를 붙여넣으면 열 자동 인식 → 오류 검수 → CSV·표 복사.</p>
+          <dl class="plans">
+            <div class="free"><dt>무료</dt><dd>무료 · 한 번에 30행</dd></div>
+            <div class="paid"><dt>유료</dt><dd>Pro 월 9,900원 · 지금은 이메일 신청(결제 링크 준비 중) · 대행 100행 29,000원부터</dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn small primary" href="https://ktown999.github.io/sellbridge/">무료로 쓰기</a>
+            <a class="btn small ghost" href="https://ktown999.github.io/sellbridge/#pricing">Pro·대행 보기</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">매장 직원·급여</span>
+          <h3>시프트브릿지</h3>
+          <p class="hook">주휴수당 230,000원, 아직 손으로 계산하세요?</p>
+          <p class="desc">주간 근무표만 넣으면 주휴수당·급여·임금명세서까지.</p>
+          <dl class="plans">
+            <div class="free"><dt>무료</dt><dd>무료 · 직원 5명까지 평생 무료</dd></div>
+            <div class="paid"><dt>유료</dt><dd>Pro 월 9,900원 (직원 6명 이상 · 30일 체험 · 도입 문의)</dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn small primary" href="https://ktown999.github.io/shiftbridge/">무료로 쓰기</a>
+            <a class="btn small ghost" href="https://ktown999.github.io/shiftbridge/#pricing">Pro·대행 보기</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">미용·1인샵</span>
+          <h3>케어브릿지</h3>
+          <p class="hook">펌하고 42일. 연락 안 한 손님은 이미 '지남'</p>
+          <p class="desc">이름과 마지막 방문일만 넣으면 다음 케어일이 보드에.</p>
+          <dl class="plans">
+            <div class="free"><dt>무료</dt><dd>무료 · 고객 15명까지 평생 무료</dd></div>
+            <div class="paid"><dt>유료</dt><dd>Pro 월 14,900원 · 팀 월 29,000원 (도입 문의)</dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn small primary" href="https://ktown999.github.io/carebridge/">무료로 쓰기</a>
+            <a class="btn small ghost" href="https://ktown999.github.io/carebridge/#pricing">Pro·대행 보기</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="baedal" style="padding-top:6px">
+    <div class="wrap">
+      <div class="feature">
+        <div>
+          <span class="tag">배달·외식</span>
+          <h3>배달한장</h3>
+          <p class="hook">2만 원 팔았는데 <b>통장엔 13,884원</b></p>
+          <p class="desc">배민·쿠팡이츠·요기요 실수령액과 메뉴 권장가, 월 손익을 한 화면에서.</p>
+          <p class="foot-note">※ 예시: 2만 원 주문, 배민배달 1구간(7.8%)·배달비 3,400원·결제 3% 기준. 6,116원은 중개이용료·배달비·결제수수료와 그 부가세 합계, 1,262원은 일반과세자 기준 매출 부가세입니다. 내 가게 요율은 계산기에서 직접 넣어 확인하세요.</p>
+        </div>
+        <div class="price-box">
+          <div class="line"><span class="free">무료</span> · 가입·설치 없음</div>
+          <div class="btns">
+            <a class="btn small primary" href="https://ktown999.github.io/baedalhanjang/">배달한장 무료로 쓰기</a>
+            <a class="btn small ghost" href="mailto:bridgeco31@gmail.com?subject=%5B%EB%B0%B0%EB%8B%AC%ED%95%9C%EC%9E%A5%5D%20%EB%A7%A4%EC%9E%A5%20%EC%86%90%EC%9D%B5%C2%B7%EB%A9%94%EB%89%B4%20%EC%9B%90%EA%B0%80%20%EC%A0%95%EB%A6%AC%20%EB%8C%80%ED%96%89%20%EB%AC%B8%EC%9D%98&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EB%B0%B0%EB%8B%AC%ED%95%9C%EC%9E%A5%20%EB%8C%80%ED%96%89%EC%9D%84%20%EB%AC%B8%EC%9D%98%ED%95%A9%EB%8B%88%EB%8B%A4.%0A%0A%C2%B7%20%EB%A7%A4%EC%9E%A5%EB%AA%85%3A%0A%C2%B7%20%EC%97%85%EC%A2%85%3A%0A%C2%B7%20%EC%9B%94%20%EB%B0%B0%EB%8B%AC%20%EB%A7%A4%EC%B6%9C%20%EA%B7%9C%EB%AA%A8%3A%0A%C2%B7%20%ED%95%84%EC%9A%94%ED%95%9C%20%EA%B2%83%3A%0A%0A%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4.">매장 손익·메뉴 원가 정리 대행 문의</a>
+          </div>
+          <p class="small-note">매장 손익·메뉴 원가 정리, 대신 해드립니다. 이메일로 문의하시면 1영업일 안에 답장드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="shortform" style="padding-top:16px">
+    <div class="wrap">
+      <div class="sf">
+        <p class="kicker">숏폼 대행 · TRACK 2</p>
+        <h2>사장님 사진·영상만으로 15초 숏폼.</h2>
+        <p class="sub">현장 촬영 없이, 약정 없이. 사장님 휴대폰에 있는 사진과 영상으로 만듭니다.</p>
+        <div class="sf-grid">
+          <div class="sf-plan">
+            <span class="name">라이트</span>
+            <div class="price">월 99,000원</div>
+            <ul>
+              <li>숏폼 2편</li>
+              <li>플레이스 소식 2회</li>
+            </ul>
+          </div>
+          <div class="sf-plan hot">
+            <span class="name">스탠다드</span>
+            <div class="price">월 149,000원</div>
+            <ul>
+              <li>숏폼 4편</li>
+              <li>플레이스 주 1회</li>
+              <li>리뷰 유도 QR·안내판</li>
+              <li>월간 리포트</li>
+            </ul>
+          </div>
+        </div>
+        <p class="sf-note">현장 촬영·광고비 별도 · 부가세 별도 안내는 문의 시 함께 드립니다.</p>
+        <div class="sf-cta">
+          <a class="btn primary" href="mailto:bridgeco31@gmail.com?subject=%5B%EC%BD%94%EC%96%B4%EB%B8%8C%EB%A6%BF%EC%A7%80%5D%20%EC%88%8F%ED%8F%BC%20%EB%8C%80%ED%96%89%20%EB%AC%B8%EC%9D%98&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94%2C%20%EC%88%8F%ED%8F%BC%20%EB%8C%80%ED%96%89%EC%9D%84%20%EB%AC%B8%EC%9D%98%ED%95%A9%EB%8B%88%EB%8B%A4.%0A%0A%C2%B7%20%EB%A7%A4%EC%9E%A5%EB%AA%85%3A%0A%C2%B7%20%EC%97%85%EC%A2%85%3A%0A%C2%B7%20%EC%9B%90%ED%95%98%EB%8A%94%20%EA%B3%84%ED%9A%8D(%EB%9D%BC%EC%9D%B4%ED%8A%B8%2F%EC%8A%A4%ED%83%A0%EB%8B%A4%EB%93%9C)%3A%0A%C2%B7%20%EC%B0%8C%20%EB%B3%B4%EB%82%BC%20%EC%9E%90%EB%A3%8C%20%EC%97%AC%EB%B6%80%3A%0A%0A%EA%B0%90%EC%82%AC%ED%95%A9%EB%8B%88%EB%8B%A4.">숏폼 대행 문의</a>
+          <span class="sub2">내 매장에 뭐가 맞는지 먼저 물어보세요.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">무료 도구 20종</p>
+        <h2>업종별로 바로 찾기</h2>
+        <p class="lead">무료 도구 20종 = 국내 9종 + 해외 프리랜서용 영문 11종. 모두 가입·설치 없이 브라우저에서 바로.</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="업종 필터">
+        <button type="button" data-filter="all" aria-pressed="true">전체 20</button>
+        <button type="button" data-filter="delivery" aria-pressed="false">배달·외식</button>
+        <button type="button" data-filter="cafe" aria-pressed="false">카페·베이커리</button>
+        <button type="button" data-filter="stay" aria-pressed="false">숙박·스테이</button>
+        <button type="button" data-filter="seller" aria-pressed="false">스마트스토어·셀러</button>
+        <button type="button" data-filter="beauty" aria-pressed="false">미용·1인샵</button>
+        <button type="button" data-filter="staff" aria-pressed="false">매장 직원·급여</button>
+        <button type="button" data-filter="free" aria-pressed="false">프리랜서·스튜디오</button>
+      </div>
+
+      <div class="dir" id="dir">
+
+        <article class="tool" data-ind="seller">
+          <span class="cat">스마트스토어·셀러</span>
+          <h3>셀브릿지</h3>
+          <p>공급사 단가표를 붙여넣으면 열 자동 인식·검수·CSV·표 복사까지. 무료 한 번에 30행.</p>
+          <a class="go" href="https://ktown999.github.io/sellbridge/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="staff">
+          <span class="cat">매장 직원·급여</span>
+          <h3>시프트브릿지</h3>
+          <p>주간 근무표만 넣으면 주휴수당·급여·임금명세서까지. 직원 5명까지 평생 무료.</p>
+          <a class="go" href="https://ktown999.github.io/shiftbridge/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="beauty">
+          <span class="cat">미용·1인샵</span>
+          <h3>케어브릿지</h3>
+          <p>이름과 마지막 방문일만 넣으면 다음 케어일이 보드에. 고객 15명까지 평생 무료.</p>
+          <a class="go" href="https://ktown999.github.io/carebridge/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="delivery cafe">
+          <span class="cat">배달·외식 <i>· 카페·베이커리</i></span>
+          <h3>배달한장</h3>
+          <p>배민·쿠팡이츠·요기요 실수령액, 메뉴 권장가, 월 손익을 한 화면에서. 무료.</p>
+          <a class="go" href="https://ktown999.github.io/baedalhanjang/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="seller">
+          <span class="cat">스마트스토어·셀러</span>
+          <h3>정산한장</h3>
+          <p>마켓 수수료·부가세·월 손익을 한 장으로. 무료.</p>
+          <a class="go" href="https://ktown999.github.io/settleone/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="cafe delivery">
+          <span class="cat">카페·베이커리 <i>· 배달·외식</i></span>
+          <h3>TableQR</h3>
+          <p>매장 정보와 메뉴만 넣으면 QR 메뉴판과 테이블 포스터가 1분 만에. 무료.</p>
+          <a class="go" href="https://ktown999.github.io/tableqr/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="cafe delivery">
+          <span class="cat">카페·베이커리 <i>· 배달·외식</i></span>
+          <h3>AllergenSheet</h3>
+          <p>포장·라벨 알레르겐 표와 개별 라벨. 한국 19항목·일본·EU 프리셋. 무료.</p>
+          <a class="go" href="https://ktown999.github.io/allergensheet/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="stay">
+          <span class="cat">숙박·스테이</span>
+          <h3>StaySheet</h3>
+          <p>다국어 하우스룰·숙박자 명부·게스트 가이드. 무료.</p>
+          <a class="go" href="https://ktown999.github.io/staysheet/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="staff delivery">
+          <span class="cat">매장 직원·급여 <i>· 배달·외식</i></span>
+          <h3>StaffSheet</h3>
+          <p>알바가 그만둬도 매장이 같은 방식으로 돌아가게. 직원 매뉴얼·오픈/마감·응대. 무료.</p>
+          <a class="go" href="https://ktown999.github.io/staffsheet/">무료로 쓰기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>QuoteSnap<span class="lang">English</span></h3>
+          <p>1분 견적서·거래명세서 PDF. 브라우저에서만.</p>
+          <a class="go" href="https://ktown999.github.io/quotesnap/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>RetainerLens<span class="lang">English</span></h3>
+          <p>리테이너 잔여 시간을 클라이언트용 링크로 보여줍니다.</p>
+          <a class="go" href="https://ktown999.github.io/retainerlens/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>RoundProof<span class="lang">English</span></h3>
+          <p>수정 라운드 승인과 증빙을 한 링크로.</p>
+          <a class="go" href="https://ktown999.github.io/roundproof/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free seller">
+          <span class="cat">프리랜서·스튜디오 <i>· 셀러</i></span>
+          <h3>LicenseCard<span class="lang">English</span></h3>
+          <p>디지털 제품 라이선스 카드(EULA)를 1분 만에.</p>
+          <a class="go" href="https://ktown999.github.io/licensecard/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free seller">
+          <span class="cat">프리랜서·스튜디오 <i>· 셀러</i></span>
+          <h3>ListingReady<span class="lang">English</span></h3>
+          <p>상품 사진 한 장을 마켓별 규격 파일로.</p>
+          <a class="go" href="https://ktown999.github.io/listingready/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>TenderGate<span class="lang">English</span></h3>
+          <p>입찰 필수 항목을 제출 전에 게이트 체크.</p>
+          <a class="go" href="https://ktown999.github.io/tendergate/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>BrandKitHub<span class="lang">English</span></h3>
+          <p>클라이언트별 브랜드 키트를 한 곳에.</p>
+          <a class="go" href="https://ktown999.github.io/brandkithub/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>AI Receipt<span class="lang">English</span></h3>
+          <p>AI 활용 내역과 사람 검수 범위를 증빙서로.</p>
+          <a class="go" href="https://ktown999.github.io/aireceipt/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>ShowClear<span class="lang">English</span></h3>
+          <p>포트폴리오 공개 범위·크레딧·기간 동의 기록.</p>
+          <a class="go" href="https://ktown999.github.io/showclear/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>CloseProof<span class="lang">English</span></h3>
+          <p>프로젝트 마감·인수인계 증빙서.</p>
+          <a class="go" href="https://ktown999.github.io/closeproof/">열어보기 →</a>
+        </article>
+
+        <article class="tool" data-ind="free">
+          <span class="cat">프리랜서·스튜디오</span>
+          <h3>ShipNote<span class="lang">English</span></h3>
+          <p>릴리스 노트·체인지로그 위젯.</p>
+          <a class="go" href="https://ktown999.github.io/shipnote/">열어보기 →</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section faq" id="faq" style="padding-top:8px">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2>자주 묻는 질문</h2>
+      </div>
+      <details open>
+        <summary>무료인가요?</summary>
+        <p>네. 표시된 무료 범위는 계속 무료입니다. Pro·대행은 손이 더 필요할 때만 고르시면 됩니다.</p>
+      </details>
+      <details>
+        <summary>회원가입이 필요한가요?</summary>
+        <p>아니요. 로그인·설치 없이 브라우저에서 바로 씁니다.</p>
+      </details>
+      <details>
+        <summary>입력한 파일이 서버로 가나요?</summary>
+        <p>아니요. 계산과 변환은 브라우저 안에서 처리됩니다.</p>
+      </details>
+      <details>
+        <summary>Pro는 어떻게 신청하나요?</summary>
+        <p>도구 안의 Pro·대행 버튼을 누르면 문의 창이 열립니다. 지금은 이메일로 신청받고, 결제 링크가 열리면 바로 결제할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>숏폼 대행은 뭘 보내 주면 되나요?</summary>
+        <p>매장·상품 사진이나 영상만 주시면 됩니다. 현장 촬영은 없습니다.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>코어브릿지 COREBRIDGE</b> · 무료 도구 20종 · Pro·대행 · 숏폼 대행</span>
+    <span>문의 <a href="mailto:bridgeco31@gmail.com">bridgeco31@gmail.com</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var chips = document.querySelectorAll('.chips button');
+  var tools = document.querySelectorAll('#dir .tool');
+  chips.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      chips.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      tools.forEach(function(t){
+        var ind = t.getAttribute('data-ind') || '';
+        if (f === 'all' || ind.split(' ').indexOf(f) >= 0) { t.hidden = false; }
+        else { t.hidden = true; }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

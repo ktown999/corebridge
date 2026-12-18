@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ktown999.github.io/corebridge/sitemap.xml
